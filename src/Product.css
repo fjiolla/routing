@@ -1,0 +1,37 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.navbar {
+    height: 70px;
+    border-bottom: 2px solid white;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo {
+    margin-right: 200px;
+    height: 50px;
+    width: 50px;
+    border-radius: 30px;
+}
+
+.items {
+    list-style-type: none;
+    width: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.item {
+    font-size: 20px;
+    margin: 0 80px;
+}
+
+a {
+    text-decoration: none;
+}
