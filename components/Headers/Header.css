@@ -1,0 +1,67 @@
+.contents {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+.content {
+    color: white;
+    display: flex;
+}
+
+.tasks {
+    display: flex;
+}
+
+#title {
+    margin: 0 20px;
+    font-size: 20px;
+    padding: 15px;
+}
+
+.showTasks {
+    all: unset;
+    display: flex;
+    margin-left: -160px;
+    margin-top: 30px;
+    flex-direction: column;
+}
+
+.show {
+    display: flex;
+    flex-direction: row;
+}
+
+.a {
+    font-size: 20px;
+    margin: 20px;
+    padding: 15px;
+}
+
+.ab {
+    text-align: center;
+    margin: 20px;
+    padding: 10px;
+    width: 280px;
+    height: 40px;
+    font-size: 20px;
+    list-style-type: none;
+    border: 2px solid gray;
+}
+
+button#title {
+    background-color: green;
+}
+
+input {
+    background-color: rgb(238, 217, 132);
+    
+}
+
+input::placeholder {
+    color:rgb(169, 169, 169);
+}

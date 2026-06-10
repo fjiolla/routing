@@ -1,6 +1,7 @@
+import './Header.css'
 function Trending() {
     return (
-        <div className='text-center text-3xl'>
+        <div className='content'>
             <h1>This is trending page</h1>
         </div>
     )

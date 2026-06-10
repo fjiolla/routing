@@ -1,6 +1,7 @@
+import './Header.css'
 function Men() {
     return (
-        <div className='text-center text-3xl'>
+        <div className='content'>
             <h1>This is Men's page</h1>
         </div>
     )
