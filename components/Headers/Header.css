@@ -26,7 +26,6 @@
 .showTasks {
     all: unset;
     display: flex;
-    margin-left: -160px;
     margin-top: 30px;
     flex-direction: column;
 }
